@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "bfl-api": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "212076bb906421fa8f55095048fabb5ff7a4094818df1ce31e265fd4c840cc73",
+      "skillPath": "skills/bfl-api/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-archival-formats": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "aaa82e6190aa4116338348b8901cc83d9eed2cb8127e7858422761936904327a",
+      "skillPath": "skills/flux-3-archival-formats/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-audio-dialogue": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "e5e4907b1666231d24d6a390ed2c0e61b77714cf7148cf8027450751908e6b95",
+      "skillPath": "skills/flux-3-audio-dialogue/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-cinematic-inserts": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "c231dfc0fcc3edeeed2f7297c85c7877b080789980f4aaf6368faeaaa90d7de3",
+      "skillPath": "skills/flux-3-cinematic-inserts/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-generate": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "66c59004f6f8a4f9cace4499aa2b8542d03ff3d1514c2b9c479f0909ad0d9d76",
+      "skillPath": "skills/flux-3-generate/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-keyframes-continuation": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "145c71cec47d1f9fad04d2b69eec9910067e210a07dcde20da6237365ad78835",
+      "skillPath": "skills/flux-3-keyframes-continuation/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-product-ads": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "2b5d4de1bc58dde0bc360c038bacee2b02f3aaf015b7d81357125335544a2e9c",
+      "skillPath": "skills/flux-3-product-ads/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-prompt-doctor": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "c0ea3a1ab96416513d6bcea6760dd0014c62bdfdbda6c57ec46b1bfd8916cc01",
+      "skillPath": "skills/flux-3-prompt-doctor/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-3-video": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "1b39f4b8e53ec49f9c7c830c55e0b7a9d62f76fd713bafb900ced6d19d60156f",
+      "skillPath": "skills/flux-3-video/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    },
+    "flux-image-best-practices": {
+      "commit": "8907d515b0ac270a988ec7a239add81ee13d6cba",
+      "computedHash": "3c94c331a1e12ebc298385dbfc4f6a2f25c215afaab811b50360fdfaf9721f47",
+      "skillPath": "skills/flux-image-best-practices/SKILL.md",
+      "source": "black-forest-labs/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

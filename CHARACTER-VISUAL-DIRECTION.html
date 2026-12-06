@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE LAST LIGHT — Character &amp; Visual Direction</title>
+<style>
+  :root { --ink:#e8e2d5; --dim:#a89f8c; --bg:#0d0c0a; --card:#161411; --gold:#c8a24a; --blood:#8e2f1c; }
+  * { box-sizing:border-box; }
+  body { background:var(--bg); color:var(--ink); font-family:Georgia,'Times New Roman',serif; margin:0; }
+  .page { max-width:900px; margin:0 auto; padding:56px 48px; page-break-after:always; }
+  .kicker { color:var(--gold); letter-spacing:3px; font-size:12px; text-transform:uppercase; }
+  h1 { font-size:44px; margin:12px 0 8px; letter-spacing:1px; }
+  h2 { font-size:28px; margin:0 0 16px; border-bottom:1px solid var(--gold); padding-bottom:8px; }
+  p, li { font-size:16px; line-height:1.65; }
+  li { margin-bottom:6px; }
+  .dim { color:var(--dim); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .card { background:var(--card); border:1px solid #2c2822; border-radius:6px; padding:20px; }
+  .card h3 { margin:0 0 8px; color:var(--gold); font-size:18px; }
+  .card p { font-size:14px; margin:6px 0; }
+  .tag { display:inline-block; font-size:12px; border:1px solid var(--gold); color:var(--gold); border-radius:20px; padding:2px 10px; margin:2px 4px 2px 0; }
+  figure { margin:0; }
+  figure img { width:100%; border-radius:4px; border:1px solid #2c2822; display:block; }
+  figcaption { font-size:13px; color:var(--dim); margin-top:6px; font-style:italic; }
+  .frames { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .bar { height:14px; border-radius:7px; background:linear-gradient(90deg,#1a2233 0%,#3a3a45 30%,#c8a24a 55%,#e8e2d5 65%,#8e2f1c 85%,#ff5a1f 100%); margin:12px 0 4px; }
+  .cover { text-align:center; padding-top:18vh; }
+  .cover .rule { width:120px; height:2px; background:var(--gold); margin:24px auto; }
+  @media print { body { background:#fff; color:#111; } .page { padding:32px; } .card { border-color:#ccc; background:#f7f5f0; } figure img { border-color:#ccc; } }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="kicker">Babelsberg × Black Forest Labs — AI short film</div>
+  <h1>NAROK PHUM</h1>
+  <div class="rule"></div>
+  <p class="dim">Character &amp; Visual Direction · 7 pages<br>
+  All imagery generated with FLUX · Identity-locked cast · Cold gloom / warm lantern key</p>
+  <p class="dim" style="margin-top:40px">Logline — A grown son searches a night palace for his vanished mother,
+  wakes a ritual to bring her back, and follows her down into a burning underworld.</p>
+</section>
+
+<!-- 2. CHARACTERS -->
+<section class="page">
+  <div class="kicker">02 · Characters</div>
+  <h2>Mother · Adult son · Childhood son</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>The Mother</h3>
+      <p>Blonde wavy hair · dark green velvet dress · barefoot.</p>
+      <p>Three readings, one face: the drained witch-portrait, the daylight memory, the distant back-view in hell. Her face is <em>never shown</em> in the underworld.</p>
+      <span class="tag">woman-crop</span><span class="tag">woman-face</span>
+    </div>
+    <div class="card">
+      <h3>The Grown Son</h3>
+      <p>Capped · early-1800s steward's dress (dark wool coat, waistcoat, cravat) · iron lantern.</p>
+      <p>Carries every solo beat. Face-forward pins for identity; from-behind framings wherever the face is not the story.</p>
+      <span class="tag">man-crop-2-256</span><span class="tag">halt</span>
+    </div>
+  </div>
+  <div class="card" style="margin-top:24px">
+    <h3>The Childhood Son</h3>
+    <p>Small boy, dark cap — soft profile only, never frontal. The unlocked face stays hidden by angle, not haze.</p>
+    <p class="dim">Standing rule: max two people per frame (one in solo beats). No third face is ever introduced.</p>
+  </div>
+</section>
+
+<!-- 3. PRESENT-DAY ENVIRONMENTS -->
+<section class="page">
+  <div class="kicker">03 · Present-day environments</div>
+  <h2>Forest &amp; Palace</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Forest (Beat 0)</h3>
+      <p>Night horror forest: gnarled trunks, ankle fog, moon shaft key left. Locked static wide — subjects cross it, it never moves.</p>
+    </div>
+    <div class="card">
+      <h3>Palace (Beats 1–2)</h3>
+      <p>Real splat rooms, night-graded: grand hall key-201 (checkered marble, gilt, chandeliers), statue antechamber key-349 (sconce, watching statue), blue mirror chamber key-700.</p>
+      <p class="dim">Continuity device: the lantern is the only warm source in every present-day frame.</p>
+    </div>
+  </div>
+  <figure style="margin-top:24px">
+    <img src="outputs/adv-p1-1door-lastframe.png" alt="Palace entry ending">
+    <figcaption>Beat 1 — entry through the palace doors, lantern first. Frame: adv-p1-1door lastframe.</figcaption>
+  </figure>
+</section>
+
+<!-- 4. MEMORIES -->
+<section class="page">
+  <div class="kicker">04 · Memories</div>
+  <h2>Mother &amp; Childhood</h2>
+  <p>Memories are graded <strong>one stop brighter + warmer</strong> in assembly — never in generation. Daylight chambers, golden garden, glowing dust. Stillness: only light and air move.</p>
+  <div class="grid2">
+    <figure>
+      <img src="outputs/adv-still-r-portrait-1k.png" alt="Witch portrait">
+      <figcaption>The palace's verdict on her: color bled out, gilt frame, one slash. Text scrawl added in post.</figcaption>
+    </figure>
+    <figure>
+      <img src="outputs/adv-still-r-memory-kid-1k.png" alt="Childhood memory">
+      <figcaption>His truth of her: daylight, arms around the boy, profiles never frontal.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 5. SUPERNATURAL WORLD -->
+<section class="page">
+  <div class="kicker">05 · Supernatural world</div>
+  <h2>Ritual &amp; Hell</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Ritual (key-349)</h3>
+      <p>Chalk-and-ash geometry only — never letters. Candles, lantern at the center, statue looming. The sigil flare <em>is</em> the answer; no separate transformation scene.</p>
+    </div>
+    <div class="card">
+      <h3>Hell (key-700 → burn)</h3>
+      <p>Dissolve language, never removal: cracks crawl, chandelier crashes, mirrors split, blue drains to ember. The fall costs him the lantern; the search finds it.</p>
+    </div>
+  </div>
+  <figure style="margin-top:24px">
+    <img src="outputs/adv-r2-4low-new-lastframe.png" alt="Ritual blaze">
+    <figcaption>The gate moment — blazing ring, lantern at center, statue watching. Frame: 4low-new lastframe.</figcaption>
+  </figure>
+</section>
+
+<!-- 6. LIGHTING & COLOR -->
+<section class="page">
+  <div class="kicker">06 · Lighting &amp; color progression</div>
+  <h2>From moonlight to ember</h2>
+  <div class="bar"></div>
+  <p class="dim">moonlit forest → candle palace → golden memory → ember hell</p>
+  <ul>
+    <li><strong>Key:</strong> cold moonlight / night gloom, always from the left; single warm practical (lantern, candle, then fire).</li>
+    <li><strong>Beats breathe through light:</strong> flame lean, chandelier sway, dust in beams — the air moves when he doesn't.</li>
+    <li><strong>The turn:</strong> warm lantern gold dies into orange ember; the blue-white answer-flash is cut, the flare lives at the ring instead.</li>
+    <li><strong>Faces:</strong> lantern underlight on him; her face softens per world (sharp in memory, drained in paint, hidden in hell).</li>
+  </ul>
+</section>
+
+<!-- 7. STORYBOARD -->
+<section class="page">
+  <div class="kicker">07 · Storyboard</div>
+  <h2>Six key frames</h2>
+  <div class="frames">
+    <figure><img src="outputs/adv-p1-1stop-lastframe.png" alt="Hook resolve"><figcaption>1 · Hook resolve — gaze up, lantern high.</figcaption></figure>
+    <figure><img src="outputs/adv-p1-1door-lastframe.png" alt="Palace entry"><figcaption>2 · Palace entry — through the doors.</figcaption></figure>
+    <figure><img src="outputs/adv-still-r-portrait-1k.png" alt="Witch mother"><figcaption>3 · The witch-mother portrait.</figcaption></figure>
+    <figure><img src="outputs/adv-r2-4low-new-lastframe.png" alt="Ritual blaze"><figcaption>4 · The ritual answers.</figcaption></figure>
+    <figure><img src="outputs/adv-r2-5face-lastframe.png" alt="Trigger face"><figcaption>5 · The trigger — focus dissolves.</figcaption></figure>
+    <figure><img src="outputs/adv-still-r-memory-kid-1k.png" alt="Childhood"><figcaption>6 · Childhood — mother and boy.</figcaption></figure>
+  </div>
+</section>
+
+</body>
+</html>

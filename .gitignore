@@ -1,0 +1,17 @@
+# source footage + renders
+demo-clip.MP4
+outputs/
+
+# internal notes
+HANDOFF.md
+
+# vendor skills (re-fetch via skills-lock.json)
+.agents/skills/
+skills/
+
+# secrets + deps (never commit)
+.env
+scripts/.env
+node_modules/
+scripts/node_modules/
+__pycache__/

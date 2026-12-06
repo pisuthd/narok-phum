@@ -1,0 +1,33 @@
+{
+  "name": "narok-phum-bfl-tests",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Low-cost BFL FLUX tryouts + local bg-remove pipeline for AI film",
+  "scripts": {
+    "credits": "node flux/01-credits.js",
+    "image:t2i": "node flux/02-image-t2i-cheap.js",
+    "image:edit": "node flux/03-image-edit-single.js",
+    "image:multiref": "node flux/04-image-multi-ref-characters.js",
+    "video:t2v": "node flux/05-video-t2v-draft-5s.js",
+    "video:i2v": "node flux/06-video-i2v-from-still.js",
+    "video:v2v": "node flux/07-video-v2v-continue.js",
+    "video:enhance": "node flux/08-video-draft-enhance.js",
+    "video:edit-bg": "node flux/09-video-edit-bg-replace.js",
+    "video:edit-style": "node flux/10-video-edit-restyle.js",
+    "video:upscale": "node flux/11-video-upscale.js",
+    "local:trim": "node local/12-local-inspect-trim.js",
+    "local:keyframes": "node local/13-local-extract-keyframes.js",
+    "local:bgremove": "node local/14-local-bgremove.js",
+    "local:composite": "node local/15-local-composite.js",
+    "local:track": "node local/17-local-camera-track.js",
+    "local:comp-test": "node local/20-comp-actor-world-test.js",
+    "adv:doctor": "node advanced/30-prompt-doctor.js",
+    "adv:insert": "node advanced/31-cinematic-insert-t2v.js",
+    "adv:dissolve": "node advanced/32-dissolve-chain-v2v.js",
+    "adv:bridge": "node advanced/33-keyframe-bridge-i2v.js",
+    "adv:audio": "node advanced/34-audio-pass.js",
+    "adv:review": "node advanced/35-review-scorecard.js",
+    "adv:opening": "node advanced/36-opening-multiref-json.js",
+    "adv:flyin": "node advanced/37-flyin-i2v.js"
+  }
+}
