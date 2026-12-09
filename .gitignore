@@ -15,3 +15,5 @@ scripts/.env
 node_modules/
 scripts/node_modules/
 __pycache__/
+
+p/
