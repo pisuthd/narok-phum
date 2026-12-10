@@ -164,53 +164,57 @@ const STILLS = {
     "cracks, same ember eyes. Photorealistic cinematic still. Exactly one figure, no people, no text.",
 },
   "kneel-front": {
-  refs: [friend, out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
-  note: "Image 1 is the friend — keep his exact face, build and clothes, LARGE in the foreground, kneeling, " +
-    "FACING THE LENS. Image 2 donates cloud-hall light, mist and palette only — no mouth, no figure. ",
+  refs: [friend, demon, out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
+  note: "Image 1 is the friend — keep his exact face, build and clothes, kneeling small center, looking UP past the lens. " +
+    "Image 2 is the smoke figure — use only its black smoke texture, ember tone and shadow look for the foreground shadow/tendrils, not a full figure. " +
+    "Image 3 donates cloud-hall light, mist and palette only — no mouth, no figure. ",
   prompt:
-    `Eye-level view over polished white marble with dense glowing white-gold cloud banks surrounding both sides, ` +
-    `sunburst glow ahead, thin mist low, cloud banks only as walls, no columns, no pillars, no poles. The friend ` +
-    `alone LARGE in the foreground, on his knees, FACING THE LENS, his full terrified face visible, soft contact ` +
-    `shadows beneath his knees on the marble. ` +
+    "High demon-POV looking down 30 degrees over polished white marble: the friend small in center on his knees, body in 3/4, " +
+    "head tilted up staring past the lens in terror, mouth open in a gasp, hands half-raised defensive, soft contact shadows " +
+    "beneath knees. A long dark living shadow stretches from the bottom foreground (camera side) across the marble and over him, " +
+    "edges smoking with thin black tendrils curling in from the frame edges. Dense glowing white-gold cloud banks blurred behind, " +
+    "thin mist low, cloud banks only as walls, no columns, no pillars, no poles, faint pale reflection dimming under the shadow. " +
     `He wears ${FRIEND_WARD} — same clothes as the reference. ` +
-    `Exactly one kneeling man, no coffin, no silhouette, no smoke. No text.`
+    "Photorealistic cinematic still, shallow depth of field. Exactly one kneeling man plus shadow presence, no coffin, no other people, no text."
 },
- "felled": {
-  refs: [friend, out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
-  note: "Image 1 is the friend: keep his exact face, build and clothes. " +
-    "Image 2 donates cloud-hall light, mist and palette only — no mouth, no figure. ",
+  "felled": {
+  refs: [friend, demon, out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
+  note: "Image 1 is the friend — keep his exact face, build and clothes. Image 2 is the smoke figure — use only its soft dark mist " +
+    "tone for a gentle shadow veil, not a full figure. Image 3 donates cloud-hall light, mist and palette only. Serene, non-violent, no injury. ",
   prompt:
-    "Eye-level front view across polished white marble, dense glowing cloud banks on both sides, " +
-    "sunburst glow behind him, thin luminous mist pooled low. The friend has completely collapsed flat " +
-    "onto the marble floor: he is lying fully stretched out on his side on the ground, his shoulder, " +
-    "ribcage, and cheek resting directly against the cold marble surface, both arms limp and heavy on " +
-    "the floor with no hand propping him up, legs bent loosely on the ground. His head lies flat on its " +
-    "side facing toward the lens, his eyes open, glassy and unfocused, staring at nothing. His skin is " +
-    "pale, washed of color, while the golden glow stays warm around him. A thin ribbon of soft gold light " +
-    "is pulled out of his chest and rises and curls away into the air, as if his spirit is being drawn " +
-    "out of him. A long dark shadow reaches across the marble over him from outside the frame. " +
-    "His clothes are neat and undisturbed. His reflection on the marble beneath him is faint and pale. " +
+    "Same high viewpoint looking down gently, moved 2 steps closer: the friend resting peacefully on his side center on polished white marble, " +
+    "settled on one hip with cheek near the marble, one arm extended softly toward the lens, legs bent relaxed, mouth softly parted, eyes half-open " +
+    "serene and unfocused gazing up past the lens, skin pale in soft light, clothes softly settled from rest. A soft ribbon of warm gold light rises " +
+    "gently from his chest and floats UP toward the soft glow above, curling delicately. A soft translucent shadow veil from the foreground rests lightly " +
+    "over the marble near him, thin mist tendrils soft in the air, marble reflection softened under the veil. Same blurred white-gold banks behind, thin mist low, no columns. " +
     `He wears ${FRIEND_WARD}, same clothes as the reference. ` +
-    "Photorealistic cinematic still, shallow depth of field. One man alone, no text.",
+    "Photorealistic cinematic still, shallow depth of field, peaceful fainting, no blood, no wound, no pain. One resting man plus soft mist veil, no text.",
 },
   "coffin-open": {
-  refs: [out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
-  note: "Image 1 donates cloud-hall light, mist and palette only. Solid stone bier with glass top lid only, sides opaque, lid removed. ",
+  refs: [out("adv-still-h1-coffin-close-1k.png"), out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
+  note: "Image 1 is the closed glass coffin — keep its exact glass coffin, frame, marble base and camera family. Image 2 " +
+    "donates cloud-hall light, mist and palette only — no mouth, no figure, no architecture. ",
   prompt:
-    "Eye-level medium shot of a low solid stone bier on polished white marble, opaque sides, no glass on the sides, with " +
-    "a clear glass top lid removed and set aside leaning against the base, open top, empty inside, white-gold cloud banks " +
-    "both sides like Image 1, sunburst glow ahead, thin mist low, no columns. Soft reflections on marble. Photorealistic " +
-    "cinematic still. No people, no text.",
+    "Tight eye-level close-up, same glass coffin as Image 1 now open and empty: clear glass top lid removed and set " +
+    "aside leaning against the base, open top, ivory burial gown folds still settled inside, polished white marble " +
+    "foreground with soft reflections filling the lower third. Coffin fills 70% of frame, head-end close to lens. " +
+    "Behind, softly blurred white-gold glow and luminous mist only like Image 2, no hall architecture, no columns, " +
+    "no sunburst. Photorealistic cinematic still, shallow depth of field, sharp on glass edge and empty folds. " +
+    "No people, no text.",
 },
   "reunion": {
-  refs: [motherFace, lead, out("adv-still-h1-exit-empty-1k.png")], aspect: "16:9",
-  note: "Image 1 is her face — keep exact eyes, nose, lips, blonde wavy hair. Image 2 is the lead — keep his exact face, " +
-    "dark cap, dark wool coat and build. Image 3 donates cloud light and mist only. ",
+  refs: [out("adv-still-h1-coffin-open-1k.png"), motherFace, lead], aspect: "16:9",
+  note: "Image 1 is the open glass coffin prop + marble + camera only — keep its exact coffin, lid position, marble base and light, " +
+    "mother wakes INSIDE it, lead kneels OUTSIDE beside it, never inside it. Image 2 is her face — keep exact eyes, nose, lips, " +
+    "blonde wavy hair. Image 3 is the lead — keep his exact face, dark cap, dark wool coat and build. ",
   prompt:
-    "Eye-level medium 2-shot on polished white marble with dense cloud banks both sides, no columns. Mother on the left " +
-    `in ${MOTHER_DRESS}, facing right; the lead on the right facing left, facing each other with eye contact, the lead ` +
-    `steadying her by the arm as she stands unsteady just out of the coffin. He wears ${LEAD_WARD} — no beige trench, ` +
-    "no plaid lining, no substitutions. Soft contact shadows beneath both. Exactly two people, no coffin in frame, no smoke. No text.",
+    "Eye-level medium-close beside the open coffin, natural wake moment: mother sitting up INSIDE the empty-opened glass coffin, " +
+    "upper body risen above the rim, turning right, unsteady, hands braced on the rim; the lead kneeling on the polished white marble " +
+    "OUTSIDE beside the coffin to her right, knees and boots on marble outside the coffin footprint, leaning in to her eye level, " +
+    "steadying her by the upper arm, eye contact, faces large in frame. Coffin low in frame with lid set aside leaning against the base. " +
+    `She wears ${MOTHER_DRESS}; he wears ${LEAD_WARD} — no beige trench, no plaid lining, no substitutions. ` +
+    "Background only softly blurred white-gold mist, no columns, no architecture, clouds defocused to bokeh. Photorealistic " +
+    "cinematic still, shallow depth of field. Exactly two people: one woman sitting up inside an open coffin, one man kneeling outside beside it, no smoke, no text.",
 },
   "point": {
     refs: [hallWide, lead, friend], aspect: "16:9",

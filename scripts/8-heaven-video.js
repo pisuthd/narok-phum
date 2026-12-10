@@ -108,33 +108,28 @@ const BOARDS = {
   pins: [KNEEL, out("adv-still-h1-felled-1k.png")],
   duration: 7, audio: true,
   prompt:
-    "One held front view, eye level, no cuts. Starting with the frightened friend kneeling on polished white " +
-    "marble, his panicked breath shortens and color drains from his face as his eyes widen. A thin ribbon " +
-    "of soft gold light begins rising from his chest while a long dark shadow creeps across the marble toward " +
-    "him from off-screen. As his eyes lose focus and go glassy, his strength gives out completely—the sudden " +
-    "weight knocks him sideways, his shoulder and hip slamming heavily onto the solid marble floor while one " +
-    "hand slaps down hard to brace himself. He lands with a heavy impact, his body rocking once as low mist " +
-    "swirls up around him and the gold ribbon streams out of his chest, curling away into the air. He settles " +
-    "into his final collapsed pose on one hip, trembling fading into stillness with open, unfocused eyes as the " +
-    "dark shadow rests over him. Same polished white marble, same cloud banks on both sides, same warm glow, " +
-    "same clothes and face throughout, with grounded contact shadows and a faint pale reflection holding on " +
-    "the floor. Sound: ragged breath thinning, a sharp gasp as he drops, heavy cloth rustle and a solid thud " +
-    "against marble, followed by a deep low rumble settling into a quiet hush. No speech, no music. No on-screen " +
-    "text, no subtitles. Real-time motion, one man only, no new people.",
+    "Opening and closing pinned, same high viewpoint looking down gently, one slow soft push-forward with a slight tilt-down, no cuts. " +
+    "Start: friend kneeling small center looking up past the lens with wonder, breath softening, becoming calm and still. " +
+    "A soft translucent shadow veil drifts gently across the marble near him, thin mist tendrils soft in the air. " +
+    "A soft ribbon of warm gold light rises gently from his chest and floats UP toward the soft glow, curling delicately. He eases sideways to rest, " +
+    "settling softly onto one hip on the marble, hand resting down gently, mist swirling softly, warm glow staying soft as the light floats. " +
+    "End: same peaceful resting pose as closing pin, veil resting lightly near him, ribbon floating above, reflection softened under the veil. " +
+    "Same marble, same blurred banks, contact shadows holding. Sound: soft breath slowing, gentle cloth settle and soft marble touch, " +
+    "deep warm low tone underneath, high thin shimmer on the ribbon, settling to hush. No speech, no music, peaceful fainting, no blood, no injury. No on-screen " +
+    "text, no subtitles. Real-time motion, one man plus soft mist veil only, no new people.",
 },
 "fell-hold": {
   src: out("adv-h1-kill-drain-7s.mp4"), duration: 5, audio: true,
   prompt:
-    "Continue seamlessly from the previous shot: the friend starts collapsed on one hip with one hand braced " +
-    "on the polished white marble and unfocused, half-open eyes. As his remaining strength fades, his braced " +
-    "arm gives way and his upper body slowly slumps down, his head resting heavily onto the marble floor as " +
-    "his eyelids flutter shut into a deep, peaceful sleep. At the same time, a faint, translucent golden wisp " +
-    "of his soul detaches gently from his chest and drifts forward smoothly toward the camera lens before " +
-    "dissolving into the air. His body goes completely limp and still on the ground. Camera holds eye-level, " +
-    "locked steady with no movement. Thin mist drifts low across the marble, cloud banks hold on both sides, " +
-    "and grounded contact shadows stay beneath him. Sound: a final soft exhale, gentle cloth rustle as his " +
-    "head meets the floor, a faint ethereal shimmer, and a low hush settling. No speech, no music. No on-screen " +
-    "text, no subtitles. Real-time motion, no cuts, one man only.",
+    "Continue seamlessly from the previous shot in the same high viewpoint looking down gently: the friend starts resting on one hip with one hand softly " +
+    "on the polished white marble and calm, half-open eyes gazing up past the lens. His braced " +
+    "arm eases down and his upper body slowly settles down, his head resting softly onto the marble floor as " +
+    "his eyelids drift shut. At the same time, the soft golden ribbon still floats gently from his chest UP toward the soft glow before " +
+    "dissolving softly, the translucent veil holding lightly near him with tendrils soft. His body becomes completely still and restful on the ground. Camera holds the high " +
+    "view with only breathing drift, no push. Thin mist drifts low across the marble, cloud banks hold blurred behind, " +
+    "and grounded contact shadows stay beneath him with reflection softened under veil. Sound: a final soft exhale, gentle cloth settle as his " +
+    "head meets the floor, a faint ethereal shimmer as the ribbon fades softly, and a low hush settling. No speech, no music, peaceful rest, no blood, no injury. No on-screen " +
+    "text, no subtitles. Real-time motion, no cuts, one man plus soft veil only.",
 },
   "coffin": {
     pins: [COFFIN], duration: 6, audio: true,
@@ -159,12 +154,15 @@ const BOARDS = {
   "reunion": {
     pins: [out("adv-still-h1-coffin-open-1k.png"), out("adv-still-h1-reunion-1k.png")], duration: 10, audio: true,
     prompt:
-      "Opening and closing pinned, eye-level, camera held. First the open empty coffin, then mother and lead facing each " +
-      "other. In order: the mother steps unsteadily out; the lead steps in and steadies her by the arm; beat; the lead, low " +
-      "guarded adult male, gentle: \"Are you all right?\" foreground and fully intelligible. Beat; the mother, adult female soft " +
-      "wondering: \"Oh... you came to help me.\" foreground and fully intelligible. Same white marble, same cloud banks both " +
-      "sides, no columns, contact shadows holding. No smoke. Sound: hush under lines, soft cloth and steps on marble, low warmth " +
-      "underneath. No music. No on-screen text, no subtitles. Real-time, no cuts, two people only.",
+      "Opening and closing frames are pinned: same open glass coffin low in frame, same marble, same soft light. " +
+      "Near-locked eye-level hold beside the coffin, background only softly blurred white-gold mist, no columns, no architecture. " +
+      "In order: tight on the empty open coffin; the mother stirs and sits up INSIDE the coffin, upper body rising above the rim; " +
+      "the lead drops to his knees on the marble OUTSIDE beside the coffin to her right, knees on marble outside the coffin, leans to her eye level and steadies her by the upper arm, " +
+      "eye contact held — she inside, he kneeling outside, coffin holds her only; beat; the lead, low guarded adult male, gentle: " +
+      "\"Are you all right?\" His line is foreground and fully intelligible. Beat; the mother, adult female soft wondering: " +
+      "\"Oh... you came to help me.\" Her line is foreground and fully intelligible. Same coffin, same gown, same coat and cap, " +
+      "contact shadows holding. Sound: luminous hush staying low under the lines, soft cloth and glass breath, knees settling on marble, low warmth " +
+      "underneath. No music. No on-screen text, no subtitles. One near-locked take, real-time, no cuts, two people: woman in coffin, man kneeling beside it only.",
   },
 };
 
