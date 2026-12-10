@@ -4,6 +4,8 @@ outputs/
 
 # internal notes
 HANDOFF.md
+plan.md
+story-note.md
 
 # vendor skills (re-fetch via skills-lock.json)
 .agents/skills/
